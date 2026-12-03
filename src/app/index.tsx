@@ -78,6 +78,14 @@ export default function Index() {
           <Text style={styles.linkText}>Review</Text>
         </Link>
 
+        <Link
+          href="/health"
+          style={[styles.link, { backgroundColor: "#e83e8c" }]}
+        >
+          <Text style={[styles.linkText, { color: "white" }]}>Health</Text>
+        </Link>
+
+
         
       </View>
     </ScrollView>
